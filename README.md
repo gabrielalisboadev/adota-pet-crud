@@ -69,7 +69,7 @@ json
 Clone o repositório:
 git clone https://github.com/gabrielalisboadev/adota-pet-crud.git
 Acesse a pasta do projeto:
-cd adote-pet
+cd adote-pet-crud-main
 Abra o arquivo index.html no navegador.
 
 Não é necessário backend local — a aplicação já consome a API online.
@@ -77,6 +77,7 @@ Não é necessário backend local — a aplicação já consome a API online.
 ## 🧠 Lógica da aplicação
 
 ### 🔄 Fluxo principal
+
 fetchData() → Busca os pets na API e renderiza os cards
 renderForm() → Abre modal de cadastro
 createData() → Envia novo pet (POST)
@@ -86,6 +87,7 @@ confirmDeleteItem(id, nome) → Modal de confirmação
 deleteItem(id) → Remove pet (DELETE)
 
 ## 🎨 Interface
+
 Layout em grid responsivo
 Cards estilizados com hover
 Modais customizados
