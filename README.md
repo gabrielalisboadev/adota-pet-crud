@@ -67,9 +67,9 @@ json
 ## ⚙️ Como executar o projeto
 
 Clone o repositório:
-git clone https://github.com/seu-usuario/adota-pet.git
+git clone https://github.com/gabrielalisboadev/adota-pet-crud.git
 Acesse a pasta do projeto:
-cd adota-pet
+cd adote-pet
 Abra o arquivo index.html no navegador.
 
 Não é necessário backend local — a aplicação já consome a API online.
